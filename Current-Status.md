@@ -91,3 +91,6 @@ Once the basics are understood, larger Unity projects can be attempted.
 Supabase is currently being used for multiplayer functionality.
 
 The backend may evolve as Ron.cool becomes larger.
+
+
+[NOTE I AM CURRENTLY IN THE PROCESS OF REWRITING THE ENTIRE BACKEND WITH MY OWN CODE IN GO (GOLANG)
