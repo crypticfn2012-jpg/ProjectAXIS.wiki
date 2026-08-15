@@ -6,6 +6,7 @@ You only get one chance at life, so make the most of it. Take the risks. Try the
 
 Anyway, enough of the motivational speech. Back to the actual goals:
 
+- To buy a proper domain
 - To improve my coding skills to the point where I don't need to rely on AI anymore. I use it **sometimes**, but I want to be able to build things myself and actually understand the code behind them.
 - To grow Ron.cool into a bigger and hopefully genuinely nice community.
 - To bring people together who share the same passions, whether that's games, coding, the web, or just making random stuff.
